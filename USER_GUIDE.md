@@ -1,6 +1,6 @@
 # Delta Green — Agent Dossiers — User Guide
 
-*Last updated: 2026-04-20 · [What's new](CHANGELOG.md)*
+*Last updated: 2026-09-07 · [What's new](CHANGELOG.md)*
 
 A digital character sheet manager for [Delta Green](https://www.delta-green.com/). Progressive Web App; installable on any device; cloud-synced across your Google account.
 
@@ -71,14 +71,16 @@ Hover (or tap) a card for quick actions: open, duplicate, export, print, delete.
 Two ways to roll an agent:
 
 ### Wizard — Guided Induction (Recommended)
-From the Roster, click **+ NEW AGENT**. A 6-step wizard walks you through:
+From the Roster, click **+ NEW AGENT**. A 6-step wizard follows the *Agent's Handbook* character creation sequence:
 
-1. **Dossier** — codename, name, profession, employer, nationality, age, description
-2. **Stats** — assign 6 core stat scores (STR, CON, DEX, INT, POW, CHA)
-3. **Profession** — pick from the Delta Green profession presets (or go custom)
-4. **Skills** — adjust skill values from the profession baseline
-5. **Bonds** — name up to 5 bonds; scores auto-fill from your CHA
-6. **Review** — final check, then **FINISH** commits the agent and drops you onto the sheet
+1. **Identity** — name, profession title, employer, nationality, sex, age, date of birth, education. Only a name is required; leave the profession title blank and it fills in from the package you pick in step 3.
+2. **Statistics** — choose one of the three Handbook methods: **point buy** (72 points, 3–18 per stat), **roll 4d6 drop lowest** six times and assign the results, or a **preset array** (13/13/12/12/11/11, 15/14/12/11/10/10, or 17/14/13/10/10/8) assigned as you like. Picking a value another stat already holds swaps the two. A descriptor (Feeble … Huge) shows beside each score; HP, WP, SAN and BP are derived automatically.
+3. **Profession** — pick one of the 18 Handbook professions, or *Other / no package*. Fixed skills are set to their package values, "choose N of" options are ticked from a list, and every *Science (any)*, *Craft (any)* or *Foreign Language* entry asks for its specialization or language. A second specialization of the same skill, and every language, is written to **Foreign Languages & Other Skills**.
+4. **Skills** — bonus skills: pick exactly **eight** at **+20%** each, with nothing above **80%**. Profession skills can be raised again, and you can add a brand-new language or specialization (it starts at 20%).
+5. **Bonds** — the profession sets how many starting bonds you get (2–4); each is seeded at your CHA. Motivations are captured on the same step. Slots can stay blank and be filled in on the sheet.
+6. **Review** — final check, then **COMMISSION AGENT** saves the dossier to the cloud and opens it.
+
+Everything the wizard writes can still be edited on the sheet afterwards.
 
 ### Quick-Add — Blank Sheet
 Once inside a dossier, open the sidebar (◁ arrow, left edge) and click **+ NEW AGENT** at the top. A blank dossier is created with defaults (all stats at 10, SAN 50, BP 40, HP 10, WP 10) and you land directly on the Personal tab.

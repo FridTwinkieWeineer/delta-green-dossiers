@@ -8,6 +8,26 @@ are listed below with the date they went live on the production URL.
 
 ---
 
+## 2026-09-07 — Handbook character creation wizard
+
+**+ NEW AGENT** on the Roster now walks the full *Agent's Handbook*
+creation sequence instead of a name-and-stats form.
+
+- **Statistics** offers all three Handbook methods: 72-point buy
+  (3–18 per stat), 4d6-drop-lowest with the six results assigned from
+  dropdowns (picking a taken value swaps), or one of the three preset
+  arrays. A descriptor shows beside each score.
+- **Profession** step with the 18 Handbook packages plus an
+  *Other / no package* option: fixed skills, "choose N of" picks, and a
+  prompt for every *(any)* specialization and language.
+- **Skills** step for bonus skills: exactly eight picks at +20%, capped
+  at 80%, including languages and specializations the profession did
+  not cover.
+- **Bonds** count comes from the profession and each starts at CHA;
+  motivations are captured on the same step.
+- Second specializations and every language are written to Foreign
+  Languages & Other Skills, matching how the sheet works.
+
 ## 2026-04-20 — Global Settings
 
 Every per-device preference lives in one place now, plus a path to the
