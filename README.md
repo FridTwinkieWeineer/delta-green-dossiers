@@ -1,6 +1,6 @@
 # Delta Green — Agent Dossiers
 
-*Last updated: 2026-04-20 · see [CHANGELOG.md](CHANGELOG.md) for a user-facing history of changes.*
+*Last updated: 2026-09-07 · see [CHANGELOG.md](CHANGELOG.md) for a user-facing history of changes.*
 
 A Progressive Web App for creating and managing [Delta Green](https://www.delta-green.com/) RPG character sheets. Sign in with Google, build your agents, track sanity, roll dice, run missions. Cloud-synced across devices, and still usable when the signal drops.
 
@@ -14,7 +14,7 @@ If you just want to play: see [QUICKSTART.md](QUICKSTART.md). Hit
 A tab-based digital character sheet that works on phones, tablets, and desktops. Each player's agents live in Firestore under their Google account, so you can close the tab on your laptop and pick up on your phone with the same roster.
 
 **Character management**
-- Create agents via a guided Wizard or drop into a blank sheet
+- Create agents via a guided Wizard that follows the Agent's Handbook (three stat methods, 18 profession packages, eight bonus skills, profession-set bonds) or drop into a blank sheet
 - Duplicate, print, export (JSON), import (PDF or JSON), delete
 - Drag-and-drop reordering in the sidebar
 - Mark agents KIA (locks fields, redacts personal data, sets a big red stamp); revivable if the GM has mercy
